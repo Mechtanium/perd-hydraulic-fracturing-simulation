@@ -1,0 +1,8 @@
+# The workflow's own Python dependencies. The build installs perd-worker
+# itself, so it is not listed here. The Qiskit notebook of the original is not
+# part of the workflow and needs its own environment.
+#
+# CPU-only torch wheels keep the image small.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.10.0
+numpy==2.4.1

@@ -1,0 +1,16 @@
+# PERD's build and Store settings for this workflow.
+# Guide: https://perd.app/docs/workflows/publishing/#compute-class-perdtoml
+
+[compute]
+# small is 2 vCPU and 8 GiB. The main operation, train, fits a network of
+# 132,609 weights on 5,000 points. Measured with two CPU threads, the default
+# training takes about 190 s and the worker peaks near 750 MB. With one thread
+# it takes about 320 s. The implicit scheme solves in well under a second.
+class = "small"
+
+[workflow]
+summary = "Hydraulic fracture width under the linearised Nordgren equation, solved by a physics-informed neural network and by an implicit scheme, with the network scored against a fine reference grid."
+tags = ["hydraulic-fracturing", "nordgren", "pinn", "physics-informed", "finite-difference", "completion", "pde"]
+category = "Completion"
+license = "MIT"
+homepage = "https://github.com/Mechtanium/perd-hydraulic-fracturing-simulation"
